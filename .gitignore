@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Vivado / EDA
+*.jou
+*.log
+*.str
+.Xil/
+vivado_pid*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.vcd
+webtalk.log
+webtalk.jou
+vivado.jou
+
+# General
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
+
+# Results/Reports
+results/*.pb
+# Keep reports/*.txt but ignore other auto-generated binaries
