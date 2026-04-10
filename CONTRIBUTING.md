@@ -8,7 +8,7 @@ Thank you for your interest in improving the COAC framework! Whether you are an 
 1. Fork the repository via the GitHub interface.
 2. Clone your fork locally:
    ```bash
-   git clone https://github.com/YOURUSERNAME/coac-cnn-accelerator.git
+   git clone https://github.com/siddharthathula/coac-cnn-accelerator.git
    cd coac-cnn-accelerator
    ```
 

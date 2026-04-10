@@ -4,8 +4,8 @@
 ![Python](https://img.shields.io/badge/python-3.10-blue.svg)
 ![Vivado](https://img.shields.io/badge/Vivado-2023.2-orange.svg)
 ![Verilog](https://img.shields.io/badge/Language-Verilog_HDL-green.svg)
-![Stars](https://img.shields.io/github/stars/YOURUSERNAME/coac-cnn-accelerator?style=social)
-![Forks](https://img.shields.io/github/forks/YOURUSERNAME/coac-cnn-accelerator?style=social)
+![Stars](https://img.shields.io/github/stars/siddharthathula/coac-cnn-accelerator?style=social)
+![Forks](https://img.shields.io/github/forks/siddharthathula/coac-cnn-accelerator?style=social)
 
 ## For Efficient CNN Processing on Edge AI Hardware
 
@@ -146,7 +146,7 @@ Clone the repository and run the setup sequence:
 
 ```bash
 # Clone the repository
-git clone https://github.com/YOURUSERNAME/coac-cnn-accelerator.git
+git clone https://github.com/siddharthathula/coac-cnn-accelerator.git
 cd coac-cnn-accelerator
 
 # Make setup executable and run
